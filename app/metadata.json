@@ -1,6 +1,0 @@
-{
-  "name": "Sistema de Inteligência Financeira Pessoal",
-  "description": "Assistente e sistema de inteligência financeira pessoal completo com gestão de receitas, despesas, cartões, investimentos, metas, faturas com OCR, assistente IA, score financeiro e backup.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
